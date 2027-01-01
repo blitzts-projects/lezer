@@ -1,4 +1,6 @@
-export {DefaultBufferLength, NodeProp, MountedTree, NodePropSource, NodeType, NodeSet, Tree,
-        TreeBuffer, SyntaxNode, SyntaxNodeRef, TreeCursor, BufferCursor, NodeWeakMap, IterMode, NodeIterator} from "./tree.ts"
-export {ChangedRange, TreeFragment, PartialParse, Parser, Input, ParseWrapper} from "./parse.ts"
-export {NestedParse, parseMixed} from "./mix.ts"
+export {DefaultBufferLength, NodeProp, MountedTree, NodeType, NodeSet, Tree, TreeBuffer, TreeCursor, NodeWeakMap, IterMode} from "./tree.ts"
+export type {NodePropSource, SyntaxNode, SyntaxNodeRef, BufferCursor, NodeIterator} from "./tree.ts"
+export {TreeFragment, Parser} from "./parse.ts"
+export type {ChangedRange, PartialParse, Input, ParseWrapper} from "./parse.ts"
+export {parseMixed} from "./mix.ts"
+export type {NestedParse} from "./mix.ts"
