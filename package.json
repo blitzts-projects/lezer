@@ -1,0 +1,248 @@
+{
+  "name": "@blitzts/lezer",
+  "version": "0.1.0",
+  "description": "Pure TypeScript source packages for Lezer parser infrastructure, with all OpenIDEA/ScriptC patches inlined",
+  "type": "module",
+  "exports": {
+    "./common": {
+      "types": "./packages/common/dist/index.d.ts",
+      "default": "./packages/common/dist/index.ts"
+    },
+    "./common/dist/index": {
+      "types": "./packages/common/dist/index.d.ts",
+      "default": "./packages/common/dist/index.ts"
+    },
+    "./common/dist/mix": {
+      "default": "./packages/common/dist/mix.ts"
+    },
+    "./common/dist/parse": {
+      "default": "./packages/common/dist/parse.ts"
+    },
+    "./common/dist/tree": {
+      "default": "./packages/common/dist/tree.ts"
+    },
+    "./cpp": {
+      "types": "./packages/cpp/dist/index.d.ts",
+      "default": "./packages/cpp/dist/index.ts"
+    },
+    "./cpp/dist/index": {
+      "types": "./packages/cpp/dist/index.d.ts",
+      "default": "./packages/cpp/dist/index.ts"
+    },
+    "./cpp/rollup.config": {
+      "default": "./packages/cpp/rollup.config.ts"
+    },
+    "./css": {
+      "types": "./packages/css/dist/index.d.ts",
+      "default": "./packages/css/dist/index.ts"
+    },
+    "./css/dist/index": {
+      "types": "./packages/css/dist/index.d.ts",
+      "default": "./packages/css/dist/index.ts"
+    },
+    "./css/rollup.config": {
+      "default": "./packages/css/rollup.config.ts"
+    },
+    "./generator": {
+      "types": "./packages/generator/dist/index.d.ts",
+      "default": "./packages/generator/dist/index.ts"
+    },
+    "./generator/dist/index": {
+      "types": "./packages/generator/dist/index.d.ts",
+      "default": "./packages/generator/dist/index.ts"
+    },
+    "./generator/dist/rollup-plugin-lezer": {
+      "types": "./packages/generator/dist/rollup-plugin-lezer.d.ts",
+      "default": "./packages/generator/dist/rollup-plugin-lezer.ts"
+    },
+    "./generator/dist/test": {
+      "types": "./packages/generator/dist/test.d.ts",
+      "default": "./packages/generator/dist/test.ts"
+    },
+    "./go": {
+      "types": "./packages/go/dist/index.d.ts",
+      "default": "./packages/go/dist/index.ts"
+    },
+    "./go/dist/index": {
+      "types": "./packages/go/dist/index.d.ts",
+      "default": "./packages/go/dist/index.ts"
+    },
+    "./go/rollup.config": {
+      "default": "./packages/go/rollup.config.ts"
+    },
+    "./highlight": {
+      "types": "./packages/highlight/dist/index.d.ts",
+      "default": "./packages/highlight/dist/index.ts"
+    },
+    "./highlight/dist/index": {
+      "types": "./packages/highlight/dist/index.d.ts",
+      "default": "./packages/highlight/dist/index.ts"
+    },
+    "./html": {
+      "types": "./packages/html/dist/index.d.ts",
+      "default": "./packages/html/dist/index.ts"
+    },
+    "./html/dist/index": {
+      "types": "./packages/html/dist/index.d.ts",
+      "default": "./packages/html/dist/index.ts"
+    },
+    "./html/rollup.config": {
+      "default": "./packages/html/rollup.config.ts"
+    },
+    "./java": {
+      "types": "./packages/java/dist/index.d.ts",
+      "default": "./packages/java/dist/index.ts"
+    },
+    "./java/dist/index": {
+      "types": "./packages/java/dist/index.d.ts",
+      "default": "./packages/java/dist/index.ts"
+    },
+    "./java/rollup.config": {
+      "default": "./packages/java/rollup.config.ts"
+    },
+    "./javascript": {
+      "types": "./packages/javascript/dist/index.d.ts",
+      "default": "./packages/javascript/dist/index.ts"
+    },
+    "./javascript/dist/index": {
+      "types": "./packages/javascript/dist/index.d.ts",
+      "default": "./packages/javascript/dist/index.ts"
+    },
+    "./javascript/rollup.config": {
+      "default": "./packages/javascript/rollup.config.ts"
+    },
+    "./json": {
+      "types": "./packages/json/dist/index.d.ts",
+      "default": "./packages/json/dist/index.ts"
+    },
+    "./json/dist/index": {
+      "types": "./packages/json/dist/index.d.ts",
+      "default": "./packages/json/dist/index.ts"
+    },
+    "./json/rollup.config": {
+      "default": "./packages/json/rollup.config.ts"
+    },
+    "./lr": {
+      "types": "./packages/lr/dist/index.d.ts",
+      "default": "./packages/lr/dist/index.ts"
+    },
+    "./lr/dist/constants": {
+      "types": "./packages/lr/dist/constants.d.ts",
+      "default": "./packages/lr/dist/constants.ts"
+    },
+    "./lr/dist/decode": {
+      "default": "./packages/lr/dist/decode.ts"
+    },
+    "./lr/dist/index": {
+      "types": "./packages/lr/dist/index.d.ts",
+      "default": "./packages/lr/dist/index.ts"
+    },
+    "./lr/dist/parse": {
+      "default": "./packages/lr/dist/parse.ts"
+    },
+    "./lr/dist/stack": {
+      "default": "./packages/lr/dist/stack.ts"
+    },
+    "./lr/dist/token": {
+      "default": "./packages/lr/dist/token.ts"
+    },
+    "./markdown": {
+      "types": "./packages/markdown/dist/index.d.ts",
+      "default": "./packages/markdown/dist/index.ts"
+    },
+    "./markdown/bin/build-readme": {
+      "default": "./packages/markdown/bin/build-readme.ts"
+    },
+    "./markdown/build": {
+      "default": "./packages/markdown/build.ts"
+    },
+    "./markdown/dist/index": {
+      "types": "./packages/markdown/dist/index.d.ts",
+      "default": "./packages/markdown/dist/index.ts"
+    },
+    "./php": {
+      "types": "./packages/php/dist/index.d.ts",
+      "default": "./packages/php/dist/index.ts"
+    },
+    "./php/dist/index": {
+      "types": "./packages/php/dist/index.d.ts",
+      "default": "./packages/php/dist/index.ts"
+    },
+    "./php/rollup.config": {
+      "default": "./packages/php/rollup.config.ts"
+    },
+    "./python": {
+      "types": "./packages/python/dist/index.d.ts",
+      "default": "./packages/python/dist/index.ts"
+    },
+    "./python/dist/index": {
+      "types": "./packages/python/dist/index.d.ts",
+      "default": "./packages/python/dist/index.ts"
+    },
+    "./python/rollup.config": {
+      "default": "./packages/python/rollup.config.ts"
+    },
+    "./rust": {
+      "types": "./packages/rust/dist/index.d.ts",
+      "default": "./packages/rust/dist/index.ts"
+    },
+    "./rust/dist/index": {
+      "types": "./packages/rust/dist/index.d.ts",
+      "default": "./packages/rust/dist/index.ts"
+    },
+    "./rust/rollup.config": {
+      "default": "./packages/rust/rollup.config.ts"
+    },
+    "./sass": {
+      "types": "./packages/sass/dist/index.d.ts",
+      "default": "./packages/sass/dist/index.ts"
+    },
+    "./sass/dist/index": {
+      "types": "./packages/sass/dist/index.d.ts",
+      "default": "./packages/sass/dist/index.ts"
+    },
+    "./sass/rollup.config": {
+      "default": "./packages/sass/rollup.config.ts"
+    },
+    "./xml": {
+      "types": "./packages/xml/dist/index.d.ts",
+      "default": "./packages/xml/dist/index.ts"
+    },
+    "./xml/dist/index": {
+      "types": "./packages/xml/dist/index.d.ts",
+      "default": "./packages/xml/dist/index.ts"
+    },
+    "./xml/rollup.config": {
+      "default": "./packages/xml/rollup.config.ts"
+    },
+    "./yaml": {
+      "types": "./packages/yaml/dist/index.d.ts",
+      "default": "./packages/yaml/dist/index.ts"
+    },
+    "./yaml/dist/index": {
+      "types": "./packages/yaml/dist/index.d.ts",
+      "default": "./packages/yaml/dist/index.ts"
+    },
+    "./yaml/rollup.config": {
+      "default": "./packages/yaml/rollup.config.ts"
+    }
+  },
+  "scriptc": {
+    "source": true
+  },
+  "sideEffects": false,
+  "license": "MIT",
+  "dependencies": {},
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blitzts-projects/lezer.git"
+  },
+  "blitzts": {
+    "upstream": "Lezer",
+    "packages": 18,
+    "pureTypeScript": true
+  }
+}
