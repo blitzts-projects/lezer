@@ -1,0 +1,26 @@
+{
+  "name": "@blitzts/lezer/highlight",
+  "version": "1.2.6",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/index.ts",
+  "module": "dist/index.ts",
+  "exports": {
+    "import": "./dist/index.ts",
+    "require": "./dist/index.ts"
+  },
+  "types": "dist/index.d.ts",
+  "scriptc": {
+    "source": true
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@lezer/highlight",
+    "upstreamVersion": "1.2.5",
+    "inlinedPatch": null,
+    "scEquivalenceRewrites": 0,
+    "tsified": true
+  }
+}

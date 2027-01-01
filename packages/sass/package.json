@@ -1,0 +1,37 @@
+{
+  "name": "@blitzts/lezer/sass",
+  "version": "1.1.1",
+  "description": "Lezer-based Sass/SCSS grammar",
+  "main": "dist/index.ts",
+  "type": "module",
+  "exports": {
+    "import": "./dist/index.ts",
+    "require": "./dist/index.ts"
+  },
+  "module": "dist/index.ts",
+  "types": "dist/index.d.ts",
+  "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/lezer/common": "workspace:*",
+    "@blitzts/lezer/lr": "workspace:*",
+    "@blitzts/lezer/highlight": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lezer-parser/sass.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@lezer/sass",
+    "upstreamVersion": "1.1.0",
+    "inlinedPatch": "patches/@lezer__sass@1.1.0.patch",
+    "scEquivalenceRewrites": 0,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
+  }
+}

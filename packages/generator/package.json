@@ -1,0 +1,56 @@
+{
+  "name": "@blitzts/lezer/generator",
+  "version": "1.8.2",
+  "description": "Parser generator for the incremental lezer parser",
+  "main": "dist/index.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.ts",
+      "require": "./dist/index.ts"
+    },
+    "./test": {
+      "import": "./dist/test.ts",
+      "require": "./dist/test.ts"
+    },
+    "./dist/test": {
+      "import": "./dist/test.ts",
+      "require": "./dist/test.ts"
+    },
+    "./rollup": {
+      "import": "./dist/rollup-plugin-lezer.ts",
+      "require": "./dist/rollup-plugin-lezer.ts"
+    }
+  },
+  "module": "dist/index.ts",
+  "types": "dist/index.d.ts",
+  "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/lezer/common": "workspace:*",
+    "@blitzts/lezer/lr": "workspace:*"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/lezer/generator.git"
+  },
+  "bin": {
+    "lezer-generator": "./src/lezer-generator.ts"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@lezer/generator",
+    "upstreamVersion": "1.8.1",
+    "inlinedPatch": "patches/@lezer__generator@1.8.1.patch",
+    "scEquivalenceRewrites": 1,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
+  }
+}

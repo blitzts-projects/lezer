@@ -1,0 +1,37 @@
+{
+  "name": "@blitzts/lezer/java",
+  "version": "1.1.6",
+  "description": "lezer-based Java grammar",
+  "main": "dist/index.ts",
+  "type": "module",
+  "exports": {
+    "import": "./dist/index.ts",
+    "require": "./dist/index.ts"
+  },
+  "module": "dist/index.ts",
+  "types": "dist/index.d.ts",
+  "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/lezer/common": "workspace:*",
+    "@blitzts/lezer/lr": "workspace:*",
+    "@blitzts/lezer/highlight": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/lezer/java.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@lezer/java",
+    "upstreamVersion": "1.1.5",
+    "inlinedPatch": null,
+    "scEquivalenceRewrites": 0,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "@blitzts/lezer/yaml",
+  "version": "1.0.5",
+  "description": "Lezer-based YAML grammar",
+  "main": "dist/index.ts",
+  "type": "module",
+  "exports": {
+    "import": "./dist/index.ts",
+    "require": "./dist/index.ts"
+  },
+  "module": "dist/index.ts",
+  "types": "dist/index.d.ts",
+  "author": "Marijn Haverbeke <marijnh@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/lezer/highlight": "workspace:*",
+    "@blitzts/lezer/lr": "workspace:*",
+    "@blitzts/lezer/common": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lezer-parser/yaml.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@lezer/yaml",
+    "upstreamVersion": "1.0.4",
+    "inlinedPatch": null,
+    "scEquivalenceRewrites": 0,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
+  }
+}

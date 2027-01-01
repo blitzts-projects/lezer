@@ -1,0 +1,16 @@
+{
+  "name": "@blitzts/lezer-source",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pure TypeScript sources for the Lezer parser ecosystem, published as the single package @blitzts/lezer with subdirectory exports",
+  "type": "module",
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "single": "node tools/single/cli.mjs && node tools/single/verify.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blitzts-projects/lezer.git"
+  },
+  "license": "MIT"
+}

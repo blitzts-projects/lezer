@@ -1,0 +1,26 @@
+{
+  "name": "@blitzts/lezer/lr",
+  "version": "1.4.12",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/index.ts",
+  "module": "dist/index.ts",
+  "exports": {
+    "import": "./dist/index.ts",
+    "require": "./dist/index.ts"
+  },
+  "types": "dist/index.d.ts",
+  "scriptc": {
+    "source": true
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@lezer/lr",
+    "upstreamVersion": "1.4.11",
+    "inlinedPatch": "patches/@lezer__lr.patch",
+    "scEquivalenceRewrites": 8,
+    "tsified": true
+  }
+}

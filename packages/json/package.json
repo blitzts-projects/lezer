@@ -1,0 +1,37 @@
+{
+  "name": "@blitzts/lezer/json",
+  "version": "1.0.4",
+  "description": "lezer-based JSON grammar",
+  "main": "dist/index.ts",
+  "type": "module",
+  "exports": {
+    "import": "./dist/index.ts",
+    "require": "./dist/index.ts"
+  },
+  "module": "dist/index.ts",
+  "types": "dist/index.d.ts",
+  "author": "Arun Srinivasan <rulfzid@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/lezer/common": "workspace:*",
+    "@blitzts/lezer/highlight": "workspace:*",
+    "@blitzts/lezer/lr": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lezer-parser/json.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@lezer/json",
+    "upstreamVersion": "1.0.3",
+    "inlinedPatch": null,
+    "scEquivalenceRewrites": 0,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
+  }
+}

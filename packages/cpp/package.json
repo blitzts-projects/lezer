@@ -1,0 +1,37 @@
+{
+  "name": "@blitzts/lezer/cpp",
+  "version": "1.1.7",
+  "description": "lezer-based C++ grammar",
+  "main": "dist/index.ts",
+  "type": "module",
+  "exports": {
+    "import": "./dist/index.ts",
+    "require": "./dist/index.ts"
+  },
+  "module": "dist/index.ts",
+  "types": "dist/index.d.ts",
+  "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/lezer/common": "workspace:*",
+    "@blitzts/lezer/highlight": "workspace:*",
+    "@blitzts/lezer/lr": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/lezer/cpp.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@lezer/cpp",
+    "upstreamVersion": "1.1.6",
+    "inlinedPatch": null,
+    "scEquivalenceRewrites": 0,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
+  }
+}
