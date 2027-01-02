@@ -197,13 +197,17 @@ for (const item of info) {
 // 3. Rewrite upstream imports in copied .ts files to relative paths.
 let rewritten = 0;
 for (const pRel of needed) {
-  if (!pRel.endsWith(".ts") || pRel.endsWith(".d.ts")) continue;
+  if (!pRel.endsWith(".ts")) continue;
   const file = path.join(OUT, "packages", pRel);
   const original = fs.readFileSync(file, "utf8");
   const next = original.replace(IMPORT_RE, (all, pre, spec, post) => {
     if (!/^@lezer\//.test(spec) && !nameToDir.has(spec)) return all;
-    const target = resolveUpstream(spec);
+    let target = resolveUpstream(spec);
     if (!target) return all;
+    if (pRel.endsWith(".d.ts")) {
+      const dtsTarget = target.replace(/\.ts$/, ".d.ts");
+      if (needed.has(dtsTarget)) target = dtsTarget;
+    }
     const fromOut = path.posix.join("packages", pRel);
     const toOut = path.posix.join("packages", target);
     let r = path.posix.relative(path.posix.dirname(fromOut), toOut);
